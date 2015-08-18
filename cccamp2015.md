@@ -21,3 +21,4 @@
     * bluecmd: Jag gillar ghetto-tältet, men ett rustikt tält kan vara bra
     * kattfisk: Ett riktigt tält hade nog varit svalare.
  * Kom någon dag tidigare för att rigga upp saker (mindre viktigt om vi hyr tält)
+ * Tryck upp stickers, alla gillar stickers.
